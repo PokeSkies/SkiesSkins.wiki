@@ -13,7 +13,7 @@ Commands and Permissions can be found [here](https://github.com/PokeSkies/SkiesS
 Information on the Main Configuration file can be found [here](https://github.com/PokeSkies/SkiesSkins/wiki/Main-Configuration).
 
 #### Skins
-Learn how to configure a GUI in the [GUI Configuration](https://github.com/PokeSkies/SkiesSkins/wiki/Skins-Configuration) guide.
+Learn how to configure a Skin in the [SkinConfiguration](https://github.com/PokeSkies/SkiesSkins/wiki/Skins-Configuration) guide.
 
 ***
 
