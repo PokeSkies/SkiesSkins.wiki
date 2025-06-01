@@ -1,0 +1,14 @@
+### Economy
+For configs options relating to currencies, you can specify both the economy mod to use and the currency to use. The mod will still load even if an integration is not found, but Currency related features will not function.
+>```json
+> "economy": "IMPACTOR",
+> "currency": "impactor:dollars"
+>```
+#### Economy Types
+The following are the different types of Economy Integrations supported.
+| Identifier | Mod                                           |
+|------------|-----------------------------------------------|
+| IMPACTOR   | [Impactor](https://modrinth.com/mod/impactor) |
+| PEBBLES    | Pebbles Economy                               |
+| COBBLEDOLLARS | [CobbleDollars](https://modrinth.com/mod/cobbledollars) |
+| BECONOMY | [BEconomy](https://modrinth.com/mod/beconomy) |
