@@ -6,8 +6,8 @@ Create your base Resource Pack files, including a pack.mcmeta file. Within it, p
 Example:
 bulbasaur_test.png -> `assets/cobblemon/textures/pokemon/0001_bulbasaur/bulbasaur_test.png`
 
-## 2 - Datapack
-Create your base Datapack files, including a pack.mcmeta file. Within it, create a species feature file within `data/cobblemon/species_features/`. This file should contain information about your aspect, including the name and Pokemon it applies to.
+## 2 - Data Pack
+Create your base Data Pack files, including a pack.mcmeta file. Within it, create a species feature file within `data/cobblemon/species_features/`. This file should contain information about your aspect, including the name and Pokemon it applies to.
 > ```json
 > {
 >   "name": ["test"],
