@@ -22,5 +22,8 @@ For actions/requirements relating to currencies, see [Supported Economies](https
 
 ***
 
+### Pack Setup
+Learn how to setup basic Resource Pack and Datapack files to work with SkiesSkins [here](https://github.com/PokeSkies/SkiesSkins/wiki/Pack-Setup).
+
 ### Examples
 Example Skin Configs can be found found [here](https://github.com/PokeSkies/SkiesSkins/wiki/Skin-Examples).
