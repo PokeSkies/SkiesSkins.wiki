@@ -15,6 +15,12 @@ Information on the Main Configuration file can be found [here](https://github.co
 #### Skins
 Learn how to configure a Skin in the [Skin Configuration](https://github.com/PokeSkies/SkiesSkins/wiki/Skins-Configuration) guide.
 
+#### Shops
+Learn how to configure a Shop in the [Shop Configuration](https://github.com/PokeSkies/SkiesSkins/wiki/Shop-Configuration) guide.
+
+#### GUIs
+Learn how to configure the GUIs in the [GUIs Configuration](https://github.com/PokeSkies/SkiesSkins/wiki/GUIs-Configuration) guide.
+
 ***
 
 ### 🪙 Supported Economies
