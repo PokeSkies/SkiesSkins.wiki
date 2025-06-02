@@ -2,12 +2,12 @@ Welcome to the SkiesSkins wiki! This is still a work in progress and will be upd
 
 ***
 
-### Commands and Permissions
+### ⌨️ Commands and Permissions
 Commands and Permissions can be found [here](https://github.com/PokeSkies/SkiesSkins/wiki/Commands-and-Permissions).
 
 ***
 
-### Configurations
+### ⚙️ Configurations
 
 #### Main (config.json)
 Information on the Main Configuration file can be found [here](https://github.com/PokeSkies/SkiesSkins/wiki/Main-Configuration).
@@ -17,13 +17,13 @@ Learn how to configure a Skin in the [Skin Configuration](https://github.com/Pok
 
 ***
 
-### Supported Economies
+### 🪙 Supported Economies
 For actions/requirements relating to currencies, see [Supported Economies](https://github.com/PokeSkies/SkiesSkins/wiki/Supported-Economies).
 
 ***
 
-### Pack Setup
+### 📦 Pack Setup
 Learn how to setup basic Resource Pack and Datapack files to work with SkiesSkins [here](https://github.com/PokeSkies/SkiesSkins/wiki/Pack-Setup).
 
-### Examples
+### 📄 Examples
 Example Skin Configs can be found found [here](https://github.com/PokeSkies/SkiesSkins/wiki/Skin-Examples).
