@@ -105,7 +105,7 @@ Item formatting to use when the skin entry is available for purchase. Available 
 > ```
 
 #### Max Uses Item
-Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the [Item Options](#item-options) section for information on configurable options.
+Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for information on configurable options.
 > ```json
 > "max_uses": {
 >   "item": "cobblemon:pokemon_model",
@@ -399,7 +399,7 @@ A list of skins IDs that will be given to the player when the package is purchas
 >```
 
 # Items
-A list of generic items that have no implemented action, typically used for background elements. These follow the [Item Options](#item-options) formatting.
+A list of generic items that have no implemented action, typically used for background elements. These follow the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for formatting.
 >```json
 > "items": {
 >   "background": {
