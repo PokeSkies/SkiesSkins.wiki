@@ -4,7 +4,7 @@ This guide explains how to configure a Shop file! Each Shop file located in `/co
 These options apply to this entire Shop.
 
 ## Title
-The name of the Shop displayed at the top of the GUI. Uses (MiniMessage formatting)[https://docs.advntr.dev/minimessage/format.html]!
+The name of the Shop displayed at the top of the GUI. Uses [MiniMessage formatting](https://docs.advntr.dev/minimessage/format.html)!
 > ```json
 > "title": "<gray>Example Shop"
 > ```
@@ -33,7 +33,7 @@ This is the economy settings to use for this Shop by default, if not overriden b
 > ```
 
 ### Economy Provider
-This is the Economy Service to use for economy related actions and checks. Refer to (Supported Economies)[https://github.com/PokeSkies/SkiesSkins/wiki/Supported-Economies] for information on supported mods.
+This is the Economy Service to use for economy related actions and checks. Refer to [Supported Economies](https://github.com/PokeSkies/SkiesSkins/wiki/Supported-Economies) for information on supported mods.
 > ```json
 > "provider": "IMPACTOR"
 > ```
@@ -105,7 +105,7 @@ Item formatting to use when the skin entry is available for purchase. Available 
 > ```
 
 #### Max Uses Item
-Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the (Item Options)[#Item Options] section for information on configurable options.
+Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the [Item Options](#item-options) section for information on configurable options.
 > ```json
 > "max_uses": {
 >   "item": "cobblemon:pokemon_model",
