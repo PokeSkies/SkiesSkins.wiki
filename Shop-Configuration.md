@@ -1,7 +1,7 @@
 This guide explains how to configure a Shop file! Each Shop file located in `/config/skiesskins/shops/` is it's own instance with unique settings available to it. The ID of the Shop is the name of the file itself.
 
 # Shop Options
-These options apply to this entire Shop.
+These are options that will apply to this entire Shop file.
 
 ## Title
 The name of the Shop displayed at the top of the GUI. Uses [MiniMessage formatting](https://docs.advntr.dev/minimessage/format.html)!
