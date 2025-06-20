@@ -1,0 +1,1 @@
+The GUI Configuration documentation is still a work in progress. These files are fairly self explanatory, but the documentation will be made soon.
