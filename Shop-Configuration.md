@@ -85,7 +85,7 @@ Defines the slots that skins from this random entry will appear in. This also de
 > ```
 
 #### Available Item
-Item formatting to use when the skin entry is available for purchase. Available placeholders are used in the example below. See the (Item Options)[#Item Options] section for information on configurable options.
+Item formatting to use when the skin entry is available for purchase. Available placeholders are used in the example below. See the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for information on configurable options.
 > ```json
 > "available": {
 >   "item": "cobblemon:pokemon_model",
@@ -211,7 +211,7 @@ Defines how skins in this entry appear when being displayed in the GUI. Availabl
 > ```
 
 #### Available Item
-Item formatting to use when the skin entry is available for purchase. Available placeholders are used in the example below. See the (Item Options)[#Item Options] section for information on configurable options.
+Item formatting to use when the skin entry is available for purchase. Available placeholders are used in the example below. See the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for information on configurable options.
 > ```json
 > "available": {
 >   "item": "cobblemon:pokemon_model",
@@ -229,7 +229,7 @@ Item formatting to use when the skin entry is available for purchase. Available 
 > ```
 
 #### Max Uses Item
-Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the [Item Options](#Item Options) section for information on configurable options.
+Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for information on configurable options.
 > ```json
 > "max_uses": {
 >   "item": "cobblemon:pokemon_model",
@@ -333,7 +333,7 @@ Defines the slots that this package will appear in. All slots will contain the s
 > ```
 
 #### Available Item
-Item formatting to use when the skin entry is available for purchase. Available placeholders are used in the example below. See the (Item Options)[#Item Options] section for information on configurable options.
+Item formatting to use when the skin entry is available for purchase. Available placeholders are used in the example below. See the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for information on configurable options.
 > ```json
 > "available": {
 >   "item": "minecraft:lime_stained_glass_pane",
@@ -351,7 +351,7 @@ Item formatting to use when the skin entry is available for purchase. Available 
 > ```
 
 #### Max Uses Item
-Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the (Item Options)[#Item Options] section for information on configurable options.
+Item formatting to use when the skin entry has reached the max purchase limit. Available placeholders are used in the example below. See the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for information on configurable options.
 > ```json
 > "max_uses": {
 >   "item": "minecraft:red_stained_glass_pane",
@@ -399,7 +399,7 @@ A list of skins IDs that will be given to the player when the package is purchas
 >```
 
 # Items
-A list of generic items that have no implemented action, typically used for background elements. These follow the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) page for formatting.
+A list of generic items that have no implemented action, typically used for background elements. These follow the [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options) formatting.
 >```json
 > "items": {
 >   "background": {
