@@ -29,5 +29,8 @@ For actions/requirements relating to currencies, see [Supported Economies](https
 ### 📦 Pack Setup
 Learn how to setup basic Resource and Data Pack files to work with SkiesSkins [here](https://github.com/PokeSkies/SkiesSkins/wiki/Pack-Setup).
 
+### 💎 Item Options
+See the configurable options for items in [Item Options](https://github.com/PokeSkies/SkiesSkins/wiki/Item-Options).
+
 ### 📄 Examples
 Example Skin Configs can be found found [here](https://github.com/PokeSkies/SkiesSkins/wiki/Skin-Examples).
