@@ -7,11 +7,25 @@ Example:
 bulbasaur_test.png -> `assets/cobblemon/textures/pokemon/0001_bulbasaur/bulbasaur_test.png`
 
 ## 2 - Data Pack
-Create your base Data Pack files, including a pack.mcmeta file. Within it, create a species feature file within `data/cobblemon/species_features/`. This file should contain information about your aspect, including the name and Pokemon it applies to.
+Create your base Data Pack files, including a pack.mcmeta file. 
+
+### 2-A - Species Feature
+Within the your Data Pack, create a species feature file within `data/cobblemon/species_features/`. This file should contain information about your aspect, like the type of aspect and it's default state.
 > ```json
 > {
->   "name": ["test"],
->   "pokemon": ["cobblemon:bulbasaur"]
+>   "keys": ["test"],
+>   "type": "flag",
+>   "isAspect": true,
+>   "default": false
+> }
+> ```
+
+### 2-B - Species Feature Assignments
+Within the your Data Pack, also create a species feature file within `data/cobblemon/species_feature_assignments/`. This file should contain a list of the Pokemon your aspect applies to.
+> ```json
+> {
+>   "pokemon": ["bulbasaur"],
+>   "features": ["test"]
 > }
 > ```
 
